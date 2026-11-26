@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Spin Cycle</title>
+    <link>https://drex29.github.io/SpinCycle/</link>
+    <atom:link href="https://drex29.github.io/SpinCycle/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-gb</language>
+    <description>A daily satirical round-up of the news, with host Conor and a rotating panel of guests. All voices are AI-generated and the characters are fictional.</description>
+    <itunes:summary>A daily satirical round-up of the news, with host Conor and a rotating panel of guests. All voices are AI-generated and the characters are fictional.</itunes:summary>
+    <itunes:author>Andy</itunes:author>
+    <itunes:image href="https://drex29.github.io/SpinCycle/cover.jpg"/>
+    <image><url>https://drex29.github.io/SpinCycle/cover.jpg</url><title>Spin Cycle</title><link>https://drex29.github.io/SpinCycle/</link></image>
+    <itunes:category text="Comedy"/>
+    <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
+    <itunes:explicit>true</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <lastBuildDate>Thu, 26 Nov 2026 16:42:03 +0000</lastBuildDate>
+    <item>
+      <title>Pilot: the Tube strike</title>
+      <description>A one-minute test episode: Conor, Hugo and Kirsty on London&#x27;s Tube strike.</description>
+      <enclosure url="https://drex29.github.io/SpinCycle/episodes/2026-11-26.mp3" length="638829" type="audio/mpeg"/>
+      <guid isPermaLink="false">spin-cycle-2026-11-26.mp3</guid>
+      <pubDate>Thu, 26 Nov 2026 16:40:54 +0000</pubDate>
+      <itunes:duration>79</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
