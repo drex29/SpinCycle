@@ -14,7 +14,17 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>true</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 26 Nov 2026 16:42:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 17:00:26 +0000</lastBuildDate>
+    <item>
+      <title>Thu 26 November: Tube strike, Nvidia&#x27;s U-turn, Henry VIII powers</title>
+      <description>Conor, Hugo and Kirsty on the Tube drivers striking over a four-day week, Nvidia reinstating Jensen Huang, the EU reset bill&#x27;s Henry VIII powers, Black Friday, and a Lords report on NHS innovation. Voices are AI generated; the characters are fictional.</description>
+      <enclosure url="https://drex29.github.io/SpinCycle/episodes/2026-11-26-2.mp3" length="6488301" type="audio/mpeg"/>
+      <guid isPermaLink="false">spin-cycle-2026-11-26-2.mp3</guid>
+      <pubDate>Thu, 26 Nov 2026 17:00:26 +0000</pubDate>
+      <itunes:duration>811</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Pilot: the Tube strike</title>
       <description>A one-minute test episode: Conor, Hugo and Kirsty on London&#x27;s Tube strike.</description>
