@@ -14,7 +14,17 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>true</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 26 Nov 2026 17:00:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 27 Nov 2026 07:50:43 +0000</lastBuildDate>
+    <item>
+      <title>Friday 27 November: net migration slump, energy bills jump, Poundland collapses</title>
+      <description>Net migration falls to its lowest since 1997, the energy price cap rises 26 per cent amid the Rosebank row, Burnham&#x27;s Brexit reset, and Poundland goes into administration.</description>
+      <enclosure url="https://drex29.github.io/SpinCycle/episodes/2026-11-27.mp3" length="5610669" type="audio/mpeg"/>
+      <guid isPermaLink="false">spin-cycle-2026-11-27.mp3</guid>
+      <pubDate>Fri, 27 Nov 2026 07:50:43 +0000</pubDate>
+      <itunes:duration>701</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Thu 26 November: Tube strike, Nvidia&#x27;s U-turn, Henry VIII powers</title>
       <description>Conor, Hugo and Kirsty on the Tube drivers striking over a four-day week, Nvidia reinstating Jensen Huang, the EU reset bill&#x27;s Henry VIII powers, Black Friday, and a Lords report on NHS innovation. Voices are AI generated; the characters are fictional.</description>
