@@ -14,7 +14,17 @@
     <itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
     <itunes:explicit>true</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 27 Nov 2026 07:50:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 07:54:44 +0000</lastBuildDate>
+    <item>
+      <title>Saturday 28 November: EU deal costs, Rosebank rebellion and a DWP cyber incident</title>
+      <description>Confusion over the cost of the UK-EU deal, a Labour rebellion over the Rosebank oil field, Kemi Badenoch&#x27;s Candidates Covenant, the DWP cyber incident and a wild week for AI stocks.</description>
+      <enclosure url="https://drex29.github.io/SpinCycle/episodes/2026-11-28.mp3" length="6022125" type="audio/mpeg"/>
+      <guid isPermaLink="false">spin-cycle-2026-11-28.mp3</guid>
+      <pubDate>Sat, 28 Nov 2026 07:54:44 +0000</pubDate>
+      <itunes:duration>752</itunes:duration>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Friday 27 November: net migration slump, energy bills jump, Poundland collapses</title>
       <description>Net migration falls to its lowest since 1997, the energy price cap rises 26 per cent amid the Rosebank row, Burnham&#x27;s Brexit reset, and Poundland goes into administration.</description>
